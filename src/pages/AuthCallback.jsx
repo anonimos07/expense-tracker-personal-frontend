@@ -28,7 +28,7 @@ export default function AuthCallback() {
     }
 
     loginWithToken(token)
-      .then(() => navigate("/", { replace: true, state: { oauthSuccess: true } }))
+      .then(() => navigate("/home", { replace: true, state: { oauthSuccess: true } }))
       .catch(() =>
         navigate("/login", { replace: true, state: { oauthError: "google_failed" } })
       );

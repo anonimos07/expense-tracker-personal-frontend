@@ -24,7 +24,7 @@ export default function Login() {
     setLoading(true);
     try {
       await login(form.username, form.password);
-      navigate("/", { replace: true });
+      navigate("/home", { replace: true });
     } catch (err) {
       const res = err.response;
       if (res?.status === 422) setFieldErrors(res.data.errors || {});

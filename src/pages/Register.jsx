@@ -30,7 +30,7 @@ export default function Register() {
     setLoading(true);
     try {
       await register(form);
-      navigate("/", { replace: true });
+      navigate("/home", { replace: true });
     } catch (err) {
       const res = err.response;
       if (res?.status === 422) setFieldErrors(res.data.errors || {});
