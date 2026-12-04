@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { NavLink } from "react-router-dom";
-import { Icon } from "./icons.jsx";
+import { Icon } from "./Icons.jsx";
 
 const NAV = [
   { to: "/home", label: "Dashboard", icon: "home", end: true },
