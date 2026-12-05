@@ -8,7 +8,7 @@ import SpendingOverview from "../components/home/SpendingOverview.jsx";
 import CategoryBreakdown from "../components/home/CategoryBreakdown.jsx";
 import BudgetProgress from "../components/home/BudgetProgress.jsx";
 import WalletList from "../components/home/WalletList.jsx";
-import RecentTransactions from "../components/home/RecentTransactions.jsx";
+import RecentTransactions from "../components/home/RecentTransaction.jsx";
 import {
   CHART_DATA,
   WALLETS,
@@ -16,7 +16,7 @@ import {
   RECENT_TRANSACTIONS,
   buildBreakdown,
 } from "../data/mockData.js";
-import "./Home.css";
+import "../Home.css";
 
 const PERIOD_LABEL = { week: "This week", month: "This month", year: "This year" };
 
